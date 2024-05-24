@@ -7,6 +7,8 @@ For more advanced hosting setups you can run the 'Tactical Intervention Revived.
 
 If you are trying to run Tactical Intervention Revived with these arguments on startup, you will have issues as administrator permissions are required. In this case, uninstall the normal client and use the [1.2.0-SERVER-SPECIAL-fb](https://github.com/vingard/Tactical-Intervention-Revived/releases/download/v1.2.0/Tactical.Intervention.Revived.Setup.1.2.0-SERVER-SPECIAL-fb.exe) version instead.
 
+The `1.2.0-SERVER-SPECIAL-fb` version cannot be installed in an administrator protected directory. It's best to install it in a directory on your C: drive. For example `C:/tacint_revived_server`.
+
 Please note that you should right click and run as administrator when installing, setting up and manually using this version. But for simply hosting the server you can execute it without admin permissions.
 
 ### Future dedicated server client
