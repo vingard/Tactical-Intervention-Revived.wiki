@@ -15,6 +15,16 @@ You will now see your new mod appear in mod manager list - it will be marked as 
 ## Developing and testing a mod
 
 ## Publising a mod
-Mods can be published using GitHub. 
+Mods can be published using GitHub. To publish a mod, make the mod directory into a git repository and host it on GitHub.
+
+If you don't know how to do this follow this simple guide:
+1. Get [GitHub Desktop](https://desktop.github.com/)
+2. Open GitHub Desktop and goto File > New Repository
+3. Get the path to your mod in Tactical Intervention Revived (click the dropdown next to the mod and open the directory, then copy the path)
+4. Paste the mod path into the 'Local path' field
+5. Fill out the name and description
+6. Ingore the other options and click 'Create repository'
+7. Now use the GitHub Desktop interface to commit and push your changes. Each time you push changes, your mod will be updated.
+8. You can now share the GitHub link to your mod, and other users can download it.
 
 ## 
