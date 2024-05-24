@@ -5,7 +5,7 @@ To host a Tactical Intervention Revived server you must port-forward the relevan
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
 `./'Tactical Intervention Revived.exe' --serverPort 27015 --serverCfg myServer.cfg`
 
-If you are trying to run Tactical Intervention Revived with these arguments on startup, you will have issues as administrator permissions are required. In this case, uninstall the normal client and use the [Tactical.Intervention.Revived.Setup.1.2.0-SERVER-ONLY-SPECIAL-VERSION-fb](https://github.com/vingard/Tactical-Intervention-Revived/releases/download/v1.2.0/Tactical.Intervention.Revived.Setup.1.2.0-SERVER-ONLY-SPECIAL-VERSION-fb.exe) version instead.
+If you are trying to run Tactical Intervention Revived with these arguments on startup, you will have issues as administrator permissions are required. In this case, uninstall the normal client and use the [1.2.0-SERVER-SPECIAL-fb](https://github.com/vingard/Tactical-Intervention-Revived/releases/download/v1.2.0/Tactical.Intervention.Revived.Setup.1.2.0-SERVER-SPECIAL-fb.exe) version instead.
 
 Please note that you should right click and run as administrator when installing, setting up and manually using this version. But for simply hosting the server you can execute it without admin permissions.
 
