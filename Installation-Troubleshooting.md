@@ -2,7 +2,7 @@
 
 > **The download is slow, timing out or erroring**
 
-If you are using a VPN, disable it and restart the launcher. Otherwise - try restarting the launcher.
+If you are using a VPN, disable it and restart the launcher. Otherwise - restart and try again later.
 
 ### Still need help?
 
