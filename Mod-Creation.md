@@ -30,5 +30,6 @@ If you don't know how to do this follow this simple guide:
 6. Ingore the other options and click 'Create repository'
 7. Now use the GitHub Desktop interface to commit and push your changes. Each time you push changes, your mod will be updated.
 8. You can now share the GitHub link to your mod, and other users can download it.
+9. Join our [Discord](https://discord.gg/DZhySxaVbr) and share your mod in the `#mod_releases` channel
 
 ## 
