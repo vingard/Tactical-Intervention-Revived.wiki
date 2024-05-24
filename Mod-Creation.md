@@ -13,6 +13,10 @@ To create a new mod follow these steps:
 You will now see your new mod appear in mod manager list - it will be marked as a 'Local Mod', this is because it is hosted on your machine locally and has not been downloaded from the internet.
 
 ## Developing and testing a mod
+* When you add, rename or remove files from your mod directory, you must press the 'Sync' button to sync your changes with the game.
+* Remember to only develop in a local mod.
+* You can edit your `mod.json` file in the base directory to change the mod details, **never change the uid**
+* You should increment the version number of your mod when you make new releases, this will allow users to update the mod automatically. Always keep the version number in the 'X.X.X' format. For example '1.6.3' is a valid version, '6.4' is not, '0.9.1' is a valid version, '0.9.1.1' is not.
 
 ## Publising a mod
 Mods can be published using GitHub. To publish a mod, make the mod directory into a git repository and host it on GitHub.
