@@ -15,5 +15,6 @@ You will now see your new mod appear in mod manager list - it will be marked as 
 ## Developing and testing a mod
 
 ## Publising a mod
+Mods can be published using GitHub. 
 
 ## 
