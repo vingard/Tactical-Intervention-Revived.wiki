@@ -10,8 +10,7 @@ To create a new mod follow these steps:
 1. Select the dropdown next to 'Add Mod' in the top left of the launcher
 2. Select 'Create a new mod' and fill out the form. For the version, enter '0.0.1'
 
-You will now see your new mod appear in mod manager list - 
-
+You will now see your new mod appear in mod manager list - it will be marked as a 'Local Mod', this is because it is hosted on your machine locally and has not been downloaded from the internet.
 
 ## Developing and testing a mod
 
