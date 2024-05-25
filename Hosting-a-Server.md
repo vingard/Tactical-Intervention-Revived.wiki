@@ -1,4 +1,4 @@
-## Intro
+## Simple hosting
 To host a Tactical Intervention Revived server you just need to select the 'Create a server' option in the server browser. Then, install and setup [playit.gg](https://playit.gg/) to make the server visible to other players.
 
 If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
