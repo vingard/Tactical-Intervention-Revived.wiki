@@ -1,5 +1,7 @@
 ## Intro
-To host a Tactical Intervention Revived server you must port-forward the relevant ports, or use a VPN tunnel such as Hamachi.
+To host a Tactical Intervention Revived server you just need to select the 'Create a server' option in the server browser. Then, install and setup [playit.gg](https://playit.gg/) to make the server visible to other players.
+
+If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
 
 ## Advanced hosting
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
