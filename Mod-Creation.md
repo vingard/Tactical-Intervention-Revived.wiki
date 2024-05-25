@@ -19,7 +19,7 @@ You will now see your new mod appear in mod manager list - it will be marked as 
 * You should increment the version number of your mod when you make new releases, this will allow users to update the mod automatically. Always keep the version number in the 'X.X.X' format. For example '1.6.3' is a valid version, '6.4' is not, '0.9.1' is a valid version, '0.9.1.1' is not.
 
 ## Publising a mod
-Mods can be published using GitHub. To publish a mod, make the mod directory into a git repository and host it on GitHub.
+Mods can be published using GitHub. To publish a mod, make the mod directory into a git repository and host it on GitHub. An example mod can be found [here](https://github.com/vingard/tacint_revived_example_mod).
 
 If you don't know how to do this follow this simple guide:
 1. Get [GitHub Desktop](https://desktop.github.com/)
