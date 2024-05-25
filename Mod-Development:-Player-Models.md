@@ -64,7 +64,7 @@ This tutorial requires **ALL** of these tools for it to work!
 * If everything went well, you should get a `models` folder inside of the `final_compiled` folder
 
 # Mod Setup
-1. [Create a new Tactical Intervention Revived Mod](https://github.com/vingard/Tactical-Intervention-Revived/wiki/Mod-Creation)
+1. [Create a new Tactical Intervention Revived Mod](https://github.com/vingard/Tactical-Intervention-Revived/wiki/Mod-Development:-Creating-a-Mod)
 2. Open its directory
 3. Copy the models folder from the `final_compiled` folder to it
 4. Copy the materials folder from the `new` folder to it
@@ -73,4 +73,4 @@ This tutorial requires **ALL** of these tools for it to work!
 
 
 # Uploading the mod
-Refer to [this](https://github.com/vingard/Tactical-Intervention-Revived/wiki/Mod-Creation#publising-a-mod)
+Refer to [this](https://github.com/vingard/Tactical-Intervention-Revived/wiki/Mod-Development:-Creating-a-Mod#publishing-a-mod)
