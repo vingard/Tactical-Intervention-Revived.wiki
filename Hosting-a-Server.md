@@ -1,7 +1,14 @@
 ## Host a multiplayer game
-To host a Tactical Intervention Revived server you just need to select the 'Create a server' option in the server browser. Then, install and setup [playit.gg](https://playit.gg/) to make the server visible to other players.
+* Install and setup [playit.gg](https://playit.gg/) to make the server visible to other players.
+* In Tactical Intervention Revived, press 'Play' to open the server browser and select 'Create a server'.
+* Configure your server options however you want to and select 'Create'.
+* That's it! - Once the server starts it may take up to a minute for it to appear on the list.
 
-If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
+Tips:
+* If it's still not visible make sure playit.gg is running correctly.
+* You can change the level without shutting the server down by running the `changelevel <MAP_NAME>` command. For example you could run `changelevel mis_highway`.
+* You can add bots using the `bot_add` command.
+* If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
 
 ## Advanced hosting
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
