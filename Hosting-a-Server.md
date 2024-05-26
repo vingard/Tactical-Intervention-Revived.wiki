@@ -7,8 +7,6 @@
 
 Tips:
 * If it's still not visible make sure playit.gg is running correctly.
-* You can change the level without shutting the server down by running the `changelevel <MAP_NAME>` command. For example you could run `changelevel mis_highway`.
-* You can add bots using the `bot_add` command.
 * If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
 
 ### Useful commands
