@@ -18,7 +18,7 @@ Tips:
 * `bot_add` - Adds a bot
 * `bot_kickall` - Removes all bots
 * `bot_killall` - Kills all bots
-* `bot_accuracy` - Changes bot accuracy (0-100) defaults to 75
+* `bot_accuracy <ACCURACY>` - Changes bot accuracy (0-100) defaults to 75
 
 ## Advanced hosting
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
