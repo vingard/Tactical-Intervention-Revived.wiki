@@ -11,6 +11,15 @@ Tips:
 * You can add bots using the `bot_add` command.
 * If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
 
+### Useful commands
+* `changelevel <MAP_NAME>` - Changes the server map
+* `kick "<USERNAME>"` - Kicks a player by username (or UserID)
+* `status` - Prints all players, with their UserID's
+* `bot_add` - Adds a bot
+* `bot_kickall` - Removes all bots
+* `bot_killall` - Kills all bots
+* `bot_accuracy` - Changes bot accuracy (0-100) defaults to 75
+
 ## Advanced hosting
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
 `./'Tactical Intervention Revived.exe' --serverPort 27015 --serverCfg myServer.cfg`
