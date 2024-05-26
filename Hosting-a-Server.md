@@ -5,9 +5,10 @@
 * Configure your server options however you want to and select 'Create'.
 * That's it! - Once the server starts it may take up to a minute for it to appear on the list.
 
-Tips:
-* If it's still not visible make sure playit.gg is running correctly.
-* If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
+> [!NOTE]
+> * If it's still not visible make sure playit.gg is running correctly.
+> * If you can't use playit.gg, you could port-forward the relevant ports or use Hamachi but this is considerably more complicated.
+
 
 ### Useful commands
 * `changelevel <MAP_NAME>` - Changes the server map
