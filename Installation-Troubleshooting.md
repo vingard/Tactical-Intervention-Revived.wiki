@@ -4,7 +4,7 @@
 
 If you are using a VPN, disable it and restart the launcher. Otherwise - restart and try again later.
 
-> **The game has downloaded, but when I connect to a server, start offline, etc, nothing is happening!
+> **The game has downloaded, but when I connect to a server, start offline, etc, nothing is happening!**
 
 Unfortunatley this seems to be a bug outside of the control of the launcher for some users, give the following steps a go:
 
