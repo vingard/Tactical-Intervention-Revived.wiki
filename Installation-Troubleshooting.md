@@ -8,6 +8,6 @@ If you are using a VPN, disable it and restart the launcher. Otherwise - restart
 
 Unfortunatley this seems to be a bug outside of the control of the launcher for some users, give the following steps a go:
 
-1. In the launcher goto `Game > Open Install Directory`, then run `_revived\_CommonRedist\InstallDeps.bat`, restarting the launcher then trying again
+1. In the launcher goto `Game > Open Install Directory`, then run `_revived\_CommonRedist\InstallDeps.bat`, after is it done, restart the launcher and try again
 2. Try launching `Tactical Intervention Revived/bin/tacint_mapkit.exe` directly, possibly with compatability settings, or other tweaks
 3. Re-installing the game, goto `Game > Uninstall Game` then re-do the installation process in launcher
