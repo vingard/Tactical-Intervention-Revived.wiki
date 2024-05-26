@@ -17,6 +17,9 @@ Tips:
 * `bot_kickall` - Removes all bots
 * `bot_killall` - Kills all bots
 * `bot_accuracy <ACCURACY>` - Changes bot accuracy (0-100) defaults to 75
+* `ti_gamemode_override <GAMEMODE_ID>` - Mission 0, TDM 1, FFA 2, INT 3
+* `ti_tdm_fraglimit <FRAG_COUNT>` - Sets the frag limit before a game of TDM is finished
+* `ti_vehicle_authmode <AUTH_MODE>` - Server authorative driving full 0, Server authorative with client prediction 1, Client authorative driving 3 (smooth but can be abused)
 
 ## Advanced hosting
 For more advanced hosting setups you can run the 'Tactical Intervention Revived.exe' launcher and start a server automatically (see below):
