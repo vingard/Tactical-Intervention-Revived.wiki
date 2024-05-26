@@ -11,7 +11,9 @@ Tips:
 
 ### Useful commands
 * `changelevel <MAP_NAME>` - Changes the server map
-* `kick "<USERNAME>"` - Kicks a player by username (or UserID)
+* `kick "<USERNAME or USER_ID>"` - Kicks a player by username (or UserID)
+* `banid <USER_ID>` - Bans a player by UserID
+* `removeid <USER_ID>` - Un-bans a player by UserID
 * `status` - Prints all players, with their UserID's
 * `bot_add` - Adds a bot
 * `bot_kickall` - Removes all bots
