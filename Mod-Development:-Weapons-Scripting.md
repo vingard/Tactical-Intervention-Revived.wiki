@@ -7,7 +7,7 @@ Weapon scripts can be found in the `scripts` folder of the tacint directory. The
 Now inside your mod, feel free to edit the weapon script, any changes you make will be applied once you mount/sync your mod and restart your game. To start with, try decreasing the `CycleTime` value (fire-rate value) to make the weapon fire super fast.
 
 ## Example of the AK47 weapon script
-`
+```
 "WeaponData"
 {
 	"WeaponType"		"Rifle"
@@ -95,4 +95,4 @@ Now inside your mod, feel free to edit the weapon script, any changes you make w
 		}
 	}
 }
-`
+```
