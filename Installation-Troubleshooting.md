@@ -4,7 +4,7 @@
 
 If you are using a VPN, disable it and restart the launcher. Otherwise - restart and try again later.
 
-> **I'm getting the 'Error: connect ETIMEDOUT 2606:50c0:8000::154:443'
+> **I'm getting the 'Error: connect ETIMEDOUT XXXX:XXXX:XXXX::XXX:XXX'**
 
 Turn off your VPN and try again. You may need to restart the launcher.
 
