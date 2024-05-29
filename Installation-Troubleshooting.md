@@ -4,6 +4,10 @@
 
 If you are using a VPN, disable it and restart the launcher. Otherwise - restart and try again later.
 
+> **I'm getting the 'Error: connect ETIMEDOUT 2606:50c0:8000::154:443'
+
+Turn off your VPN and try again. You may need to restart the launcher.
+
 > **The game has downloaded, but when I connect to a server, start offline, etc, nothing is happening!**
 
 Unfortunatley this seems to be a bug outside of the control of the launcher for some users, give the following steps a go:
